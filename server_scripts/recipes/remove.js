@@ -17,6 +17,7 @@ onEvent('recipes', event => {
 		{id: 'immersiveengineering:arcfurnace/ore_cobalt'},
 		{id: 'immersiveengineering:arcfurnace/ore_osmium'}
 	])
+	event.remove({id: /tfc_food_compat:bulk_smoking\/([\w]+)/})
 	//
 	// ================================== remove all recipes for type =========================================================
 	//
