@@ -42,6 +42,10 @@ onEvent('block.modification', event => {
     event.modify('minecraft:end_portal_frame', block => {
         block.destroySpeed = 40
     })
+    // Fix chisel stations being indestructible
+    event.modify('chiselsandbits:chiseled_printer', block => {
+        block.destroySpeed = 5
+    })
 
 
 

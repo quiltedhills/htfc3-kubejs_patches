@@ -39,7 +39,13 @@ onEvent('tags.blocks', event => {
     event.add('minecraft:mineable/pickaxe', [
         'weather2:weather_forecast',
         'weather2:tornado_siren',
-        'minecraft:end_portal_frame'
+        'minecraft:end_portal_frame',
+        'chiselsandbits:chiseled_printer'
+    ])
+    event.add('minecraft:mineable/axe', [
+        'sewingkit:sewing_station',
+        'sewingkit:storing_sewing_station',
+        'chiselsandbits:chiseled_printer'
     ])
     event.add('minecraft:mineable/shovel', [
         'weather2:sand_layer',
@@ -102,10 +108,6 @@ onEvent('tags.blocks', event => {
     ])
     event.add('tfc:can_collapse', [
         /^tfc:raw_sandstone\/.+/
-    ])
-    event.add('minecraft:mineable/axe', [
-        'sewingkit:sewing_station',
-        'sewingkit:storing_sewing_station'
     ])
     event.add('twilightforest:portal/edge', [
         '#tfc:dirt',
@@ -227,6 +229,8 @@ onEvent('tags.blocks', event => {
 })
 // ===== FLUIDS
 onEvent('tags.fluids', event => {
+    event.add('#forge:ethylene', ['#forge:ethene'])
+
     event.add('tfc:milks', 'kubejs:oat_milk')
     event.add('tfc:milk_vinegar', ['kubejs:goat_milk_vinegar', 'kubejs:yak_milk_vinegar'])
 
