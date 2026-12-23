@@ -1,0 +1,592 @@
+type = menu
+
+customization-meta {
+  identifier = net.minecraft.client.gui.screens.TitleScreen
+  randomgroup = 1
+  renderorder = foreground
+  randommode = false
+  randomonlyfirsttime = false
+}
+
+customization {
+  name = tfch
+  action = setbackgroundslideshow
+}
+
+customization {
+  keepaspectratio = false
+  action = backgroundoptions
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_multiplayer_button%
+  orientation = bottom-centered
+  x = 3
+  action = movebutton
+  y = -100
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_multiplayer_button%
+  width = 86
+  action = resizebutton
+  height = 15
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_multiplayer_button%
+  loopbackgroundanimations = true
+  restartbackgroundanimations = true
+  action = setbuttontexture
+  backgroundhovered = config/fancymenu/button/single_push.png
+  backgroundnormal = config/fancymenu/button/single.png
+}
+
+customization {
+  identifier = %id=button_compatibility_id:forge_titlescreen_mods_button%
+  orientation = bottom-centered
+  x = 25
+  action = movebutton
+  y = -84
+}
+
+customization {
+  identifier = %id=button_compatibility_id:forge_titlescreen_mods_button%
+  width = 42
+  action = resizebutton
+  height = 15
+}
+
+customization {
+  identifier = %id=button_compatibility_id:forge_titlescreen_mods_button%
+  action = setbuttonlabel
+  value = Mods
+}
+
+customization {
+  identifier = %id=button_compatibility_id:forge_titlescreen_mods_button%
+  loopbackgroundanimations = true
+  restartbackgroundanimations = true
+  action = setbuttontexture
+  backgroundhovered = config/fancymenu/button/single_push.png
+  backgroundnormal = config/fancymenu/button/single.png
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_copyright_button%
+  action = hidebutton
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_accessibility_button%
+  orientation = bottom-centered
+  x = 3
+  action = movebutton
+  y = -84
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_accessibility_button%
+  width = 20
+  action = resizebutton
+  height = 15
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_accessibility_button%
+  action = setbuttonlabel
+  value = Acc
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_accessibility_button%
+  loopbackgroundanimations = true
+  restartbackgroundanimations = true
+  action = setbuttontexture
+  backgroundhovered = config/fancymenu/button/single_push.png
+  backgroundnormal = config/fancymenu/button/single.png
+}
+
+customization {
+  identifier = %id=376310%
+  orientation = bottom-centered
+  x = 69
+  action = movebutton
+  y = -84
+}
+
+customization {
+  identifier = %id=376310%
+  width = 20
+  action = resizebutton
+  height = 15
+}
+
+customization {
+  identifier = %id=376310%
+  loopbackgroundanimations = true
+  restartbackgroundanimations = true
+  action = setbuttontexture
+  backgroundhovered = config/fancymenu/button/single_push.png
+  backgroundnormal = config/fancymenu/button/single.png
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_singleplayer_button%
+  orientation = bottom-centered
+  x = -76
+  action = movebutton
+  y = -116
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_singleplayer_button%
+  width = 165
+  action = resizebutton
+  height = 15
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_singleplayer_button%
+  action = setbuttonlabel
+  value = Play Alone
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_singleplayer_button%
+  loopbackgroundanimations = true
+  restartbackgroundanimations = true
+  action = setbuttontexture
+  backgroundhovered = config/fancymenu/button/single_push.png
+  backgroundnormal = config/fancymenu/button/single.png
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_realms_button%
+  action = hidebutton
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_realms_button%
+  orientation = bottom-centered
+  x = -76
+  action = movebutton
+  y = -96
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_realms_button%
+  width = 76
+  action = resizebutton
+  height = 15
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_realms_button%
+  action = setbuttonlabel
+  value = Wiki (WIP)
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_realms_button%
+  loopbackgroundanimations = true
+  restartbackgroundanimations = true
+  action = setbuttontexture
+  backgroundhovered = config/fancymenu/button/single_push.png
+  backgroundnormal = config/fancymenu/button/single.png
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_realms_button%
+  action = setbuttondescription
+  description = Also consider visiting our Discord for modpack help!
+}
+
+customization {
+  identifier = %id=4936%
+  orientation = bottom-centered
+  x = 3
+  action = movebutton
+  y = -68
+}
+
+customization {
+  identifier = %id=4936%
+  width = 64
+  action = resizebutton
+  height = 15
+}
+
+customization {
+  identifier = %id=4936%
+  loopbackgroundanimations = true
+  restartbackgroundanimations = true
+  action = setbuttontexture
+  backgroundhovered = config/fancymenu/button/single_push.png
+  backgroundnormal = config/fancymenu/button/single.png
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_options_button%
+  orientation = bottom-centered
+  x = -76
+  action = movebutton
+  y = -100
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_options_button%
+  width = 76
+  action = resizebutton
+  height = 15
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_options_button%
+  loopbackgroundanimations = true
+  restartbackgroundanimations = true
+  action = setbuttontexture
+  backgroundhovered = config/fancymenu/button/single_push.png
+  backgroundnormal = config/fancymenu/button/single.png
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_quit_button%
+  orientation = bottom-centered
+  x = -76
+  action = movebutton
+  y = -24
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_quit_button%
+  width = 165
+  action = resizebutton
+  height = 22
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_quit_button%
+  loopbackgroundanimations = true
+  restartbackgroundanimations = true
+  action = setbuttontexture
+  backgroundhovered = config/fancymenu/button/single_push.png
+  backgroundnormal = config/fancymenu/button/single.png
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_quit_button%
+  action = sethoverlabel
+  label = See you {"placeholder":"playername"}
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_language_button%
+  orientation = bottom-centered
+  x = 69
+  action = movebutton
+  y = -68
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_language_button%
+  width = 20
+  action = resizebutton
+  height = 15
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_language_button%
+  action = setbuttonlabel
+  value = EN
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_language_button%
+  loopbackgroundanimations = true
+  restartbackgroundanimations = true
+  action = setbuttontexture
+  backgroundhovered = config/fancymenu/button/single_push.png
+  backgroundnormal = config/fancymenu/button/single.png
+}
+
+customization {
+  orientation = top-left
+  hidden = true
+  x = 186
+  width = 268
+  action = deep_customization_element:title_screen_forge_top
+  actionid = 6e1c2590-0b39-4f62-811c-014864314cee1674080657841
+  y = 4
+  height = 19
+}
+
+customization {
+  orientation = top-left
+  hidden = true
+  x = 2
+  width = 108
+  action = deep_customization_element:title_screen_branding
+  actionid = 7aa5fec3-7be2-4932-bd49-d2373d87be4c1674080657849
+  y = 301
+  height = 40
+}
+
+customization {
+  orientation = top-left
+  hidden = true
+  x = 411
+  width = 228
+  action = deep_customization_element:title_screen_forge_copyright
+  actionid = e9319ab7-5394-45f3-8ffe-4e2015ac08b41674080657849
+  y = 323
+  height = 9
+}
+
+customization {
+  orientation = top-left
+  hidden = true
+  x = 423
+  width = 13
+  action = deep_customization_element:title_screen_realms_notification
+  actionid = 9541eb26-a306-4b5b-93cd-05943041e7f71674080657849
+  y = 185
+  height = 13
+}
+
+customization {
+  orientation = top-left
+  hidden = true
+  x = 183
+  width = 274
+  action = deep_customization_element:title_screen_logo
+  actionid = dc453134-b207-4b3d-a07b-b7d6084fb9de1674080657849
+  y = 30
+  height = 52
+}
+
+customization {
+  orientation = original
+  splash_color = #ffff00
+  hidden = true
+  x = 0
+  width = 60
+  splash_rotation = -20
+  action = deep_customization_element:title_screen_splash
+  actionid = 29db259c-f625-4325-beb1-e5bdf6abcf371674080657849
+  y = 0
+  height = 30
+}
+
+customization {
+  orientation = bottom-centered
+  restartbackgroundanimations = true
+  buttonaction = openlink;https://www.twitch.tv/sir_robson%btnaction_splitter_fm%
+  backgroundhovered = config/fancymenu/button/tw-butt-hov.png
+  description = my live streams
+  label = 
+  loopbackgroundanimations = true
+  x = -20
+  width = 53
+  action = addbutton
+  actionid = 9d5eb8f0-9310-41d8-9064-91c22a7c81401674310409598
+  y = -52
+  backgroundnormal = config/fancymenu/button/tw-butt.png
+  height = 14
+}
+
+customization {
+  orientation = bottom-centered
+  restartbackgroundanimations = true
+  buttonaction = openlink;https://discord.gg/UP8gSjf9wr%btnaction_splitter_fm%
+  backgroundhovered = config/fancymenu/button/dsc-butt-hov.png
+  description = you need help - join us
+  label = 
+  loopbackgroundanimations = true
+  x = 36
+  width = 53
+  action = addbutton
+  actionid = 11e52087-8f47-4c49-9410-426f8028e1b31674312562830
+  y = -52
+  backgroundnormal = config/fancymenu/button/dsc-butt.png
+  height = 14
+}
+
+customization {
+  orientation = top-left
+  restartbackgroundanimations = true
+  buttonaction = openlink;https://paypal.me/sirrobson75%btnaction_splitter_fm%
+  backgroundhovered = config/fancymenu/button/pp.png
+  description = buy me a coffee
+  label = 
+  loopbackgroundanimations = true
+  hoverlabel = 
+  x = 411
+  width = 15
+  action = addbutton
+  actionid = 9e7b8fca-de9b-4593-b791-9488e4bca2341689105227822
+  y = 290
+  backgroundnormal = config/fancymenu/button/pp.png
+  height = 14
+}
+
+customization {
+  orientation = bottom-centered
+  restartbackgroundanimations = true
+  buttonaction = openlink;https://www.youtube.com/@sir.Robson/playlists%btnaction_splitter_fm%
+  backgroundhovered = config/fancymenu/button/yt-butt-hov.png
+  description = my recordings
+  label = 
+  loopbackgroundanimations = true
+  x = -76
+  width = 53
+  action = addbutton
+  actionid = 0dd5d86e-22a9-44e1-bb16-709837b338971674313270035
+  y = -52
+  backgroundnormal = config/fancymenu/button/yt-butt.png
+  height = 14
+}
+
+customization {
+  path = config/fancymenu/images/sr_presents.png
+  orientation = top-left
+  x = 376
+  width = 93
+  action = addtexture
+  actionid = 0f9bb8a9-7fd2-46ae-8b31-7eefd8ee354c1676386125516
+  y = 25
+  height = 9
+}
+
+customization {
+  orientation = bottom-centered
+  restartbackgroundanimations = true
+  buttonaction = openlink;https://youtu.be/ICg_xqBBN2g?si=TnGHY7qcYO69vpAh%btnaction_splitter_fm%
+  backgroundhovered = config/fancymenu/button/single_push.png
+  label = - life is OK -
+  loopbackgroundanimations = true
+  hoverlabel = music for you
+  x = -76
+  width = 76
+  action = addbutton
+  actionid = 4872b2ea-590f-4c69-827f-cdf1c8822e231683217014895
+  y = -68
+  backgroundnormal = config/fancymenu/button/single.png
+  height = 15
+}
+
+customization {
+  path = config/fancymenu/images/logo-tfch-1182.png
+  orientation = top-centered
+  x = -157
+  width = 322
+  action = addtexture
+  actionid = e3d86bbc-ccef-43e3-bfa3-b825c122956f1699705525559
+  y = 16
+  height = 84
+}
+
+customization {
+  orientation = bottom-centered
+  restartbackgroundanimations = true
+  buttonaction = joinserver;server1us.hardrockv3.no%btnaction_splitter_fm%
+  backgroundhovered = config/fancymenu/button/single_push.png
+  description = US-based%n%%n%{"placeholder":"servermotd","values":{"ip":"v3s1.rdgames.no","line":"2"}}%n%Join our Discord and read the rules before joining!
+  label = S1 {"placeholder":"serverstatus","values":{"ip":"v3s1.rdgames.no"}}
+  loopbackgroundanimations = true
+  x = -76
+  width = 50
+  action = addbutton
+  actionid = 8bcc5299-cc60-4d76-998e-c2822b8266bc1728308157616
+  y = -37
+  backgroundnormal = config/fancymenu/button/single.png
+  height = 12
+}
+
+customization {
+  orientation = bottom-centered
+  restartbackgroundanimations = true
+  buttonaction = openlink;https://hardrock.ovh/wiki%btnaction_splitter_fm%
+  backgroundhovered = config/fancymenu/button/single_push.png
+  description = Also consider joining our Discord for modpack support!
+  label = Wiki (WIP)
+  loopbackgroundanimations = true
+  x = -76
+  width = 76
+  action = addbutton
+  actionid = 8ab0a308-0273-4ac4-a108-165e9b5e0b4d1753583285717
+  y = -84
+  backgroundnormal = config/fancymenu/button/single.png
+  height = 15
+}
+
+customization {
+  orientation = bottom-centered
+  restartbackgroundanimations = true
+  buttonaction = joinserver;server3us.hardrockv3.no%btnaction_splitter_fm%
+  backgroundhovered = config/fancymenu/button/single_push.png
+  description = EU-based%n%%n%{"placeholder":"servermotd","values":{"ip":"v3s2.rdgames.no","line":"2"}}%n%Join our Discord and read the rules before joining!
+  label = S2 {"placeholder":"serverstatus","values":{"ip":"v3s2.rdgames.no"}}
+  loopbackgroundanimations = true
+  x = 8
+  width = 50
+  action = addbutton
+  actionid = a73b10a0-f12b-495a-b2c2-40e2c1b1b1f21753583720569
+  y = -37
+  backgroundnormal = config/fancymenu/button/single.png
+  height = 12
+}
+
+customization {
+  orientation = bottom-centered
+  restartbackgroundanimations = true
+  backgroundhovered = config/fancymenu/button/single.png
+  description = Players: {"placeholder":"serverplayercount","values":{"ip":"v3s2.rdgames.no"}}%n%Ping: {"placeholder":"serverping","values":{"ip":"v3s2.rdgames.no"}}
+  label = {"placeholder":"serverplayercount","values":{"ip":"v3s2.rdgames.no"}}
+  clicksound = config/fancymenu/audio/none.wav
+  loopbackgroundanimations = true
+  x = 59
+  width = 30
+  action = addbutton
+  actionid = e8ae2ceb-b21a-4927-aab0-cdb104c299231753584453245
+  y = -37
+  backgroundnormal = config/fancymenu/button/single.png
+  height = 12
+}
+
+customization {
+  orientation = bottom-centered
+  restartbackgroundanimations = true
+  backgroundhovered = config/fancymenu/button/single.png
+  description = Players: {"placeholder":"serverplayercount","values":{"ip":"v3s1.rdgames.no"}}%n%Ping: {"placeholder":"serverping","values":{"ip":"v3s1.rdgames.no"}}
+  label = {"placeholder":"serverplayercount","values":{"ip":"v3s1.rdgames.no"}}
+  clicksound = config/fancymenu/audio/none.wav
+  loopbackgroundanimations = true
+  x = -24
+  width = 30
+  action = addbutton
+  actionid = bbd0b525-ba58-47d0-be10-575ad3c2be031753584490463
+  y = -37
+  backgroundnormal = config/fancymenu/button/single.png
+  height = 12
+}
+
+customization {
+  orientation = bottom-left
+  enable_scrolling = true
+  shadow = true
+  scale = 1.0
+  source = HTFC3 v1.7.0
+  text_border = 0
+  case_mode = normal
+  source_mode = direct
+  line_spacing = 1
+  x = 1
+  width = 96
+  action = custom_layout_element:fancymenu_customization_item_text
+  actionid = 43ee5e57-c3c0-4883-90e6-4dd2d94872db1794941745057
+  y = -12
+  alignment = left
+  height = 12
+}
+
