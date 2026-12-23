@@ -46,14 +46,20 @@ onEvent('recipes', event => {
     event.replaceInput({type: 'minecraft:crafting_shapeless'}, 'minecraft:fishing_rod', '#forge:fishing_rods')
     // tfc shapeless
     event.replaceInput({type: 'tfc:advanced_shapeless_crafting'}, 'tfc:spindle', '#forge:spindles')
+
     // replacing inputs that use specific glue types to use forge:glue tag
     const glueLike = ['#forge:slimeballs', '#bookshelf:slime_balls']
     glueLike.forEach((tag) => event.replaceInput({ not: { id: /^tconstruct/ } }, tag, '#forge:glue'))
     event.replaceInput({id: 'minecraft:hardrock/cr_mixing/ichor_dirt'}, '#forge:glue', 'tconstruct:ichor_slime_ball') // fixing ichor dirt mixing because it's not included in tconstruct recipe id
     event.replaceInput({id: 'tconstruct:common/slime/lead'}, '#bookshelf:slime_balls', '#forge:glue') // meanwhile tinkers had their own lead crafting recipe that only takes bookshelf:slime_balls
+    // Make Ethylene cross-compatible
+    event.replaceInput('immersivepetroleum:ethylene', '#forge:ethylene')
+    event.replaceInput('mekanism:ethene',             '#forge:ethylene')
+    event.replaceInput('#forge:ethene',               '#forge:ethylene')
+    event.replaceOutput('immersivepetroleum:ethylene', 'mekanism:ethene')
 
 
-    //replace output
+    // Global ingot tweak
     event.replaceOutput({}, 'minecraft:gold_ingot', 'tfc:metal/ingot/gold')
     event.replaceOutput({}, 'minecraft:copper_ingot', 'tfc:metal/ingot/copper')
 })

@@ -229,7 +229,7 @@ onEvent('tags.blocks', event => {
 })
 // ===== FLUIDS
 onEvent('tags.fluids', event => {
-    event.add('#forge:ethylene', ['#forge:ethene'])
+    event.add('forge:ethylene', ['#forge:ethene'])
 
     event.add('tfc:milks', 'kubejs:oat_milk')
     event.add('tfc:milk_vinegar', ['kubejs:goat_milk_vinegar', 'kubejs:yak_milk_vinegar'])
