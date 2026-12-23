@@ -46,6 +46,7 @@ Full changelogs (each section is roughly ordered by modpack progression):
 ### Quality of Life
 • Lowered required temperature for some TFC pot water boiling recipes from like 500C to 100C, making them work with Peat and making them trigger earlier  
 • Players no longer randomly emit pollution after eating food  
+• Berry bushes no longer inflict poison when stepped into  
 • Made pollution pass through more non-solid blocks than just trapdoors (search `$pollution_passthrough` in JEI!)  
 • Made metal Powder and Pellets melt a little faster, so that they do not have the same melting speed as Briquettes. They are still the best, but now melting Powder or Pellets is not as punishing  
 • Made it possible to reignite Dead Torches with a Permanent Torch in hand (previously you had to specifically hold a non-permanent TFC Torch)  
@@ -82,6 +83,7 @@ Full changelogs (each section is roughly ordered by modpack progression):
 • Made item despawn protection for sluices more reliable: closing and re-opening the world in singleplayer (or the server restarting in multiplayer) no longer removes protection from dropped items. Just as a reminder, items that can be sluiced and that are on top of a sluice never despawn! Sluicing outputs still despawn, and need something like a hopper.  
 • Fixed Supplementaries' Ash not being a valid alternative to TFC's Wood Ash  
 • Disabled duplicate Bamboo-related blocks from Macaw's TFC AIO  
+• Fixed Chisel Stations being unbreakable  
 • Fixed applying respirator filters via crafting table causing a crash  
 • Fixed some TC tool parts melting into more metal than what they are made from  
 • Fixed sequenced recipes for metal AdChimneys blocks, RS processors  
