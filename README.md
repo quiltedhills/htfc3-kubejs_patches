@@ -65,9 +65,9 @@ Full changelogs (each section is roughly ordered by modpack progression):
 • Added TFC armor resistance values to the Pneumatic Suit and the Mekasuit  
 • Made all PNC and Mekanism blocks resistant to falling blocks  
 • Made Ethylene from Immersive Petroleum and Mekanism cross-compatible  
-• Osmium nuggets can now be rarely obtained from washing certain gems. This makes UV boxes obtainable without a Netherite drill that is needed to start excavating osmium-fluorite veins  
 
 ### Balancing
+• Fixed the Plant Fiber recipe for Dead Torches becoming very, very expensive in one of the 1.6.x updates. Also made dead torches cheaper across the board  
 • Made the Supplementaries Soap recipe accept more blubber  
 • Disabled FD's Pumpkin Slices and replaced all recipe usages with TFC's Pumpkin Chunks  
 • Made Manure compostable  
@@ -76,14 +76,15 @@ Full changelogs (each section is roughly ordered by modpack progression):
 • Made the Cake recipe also accept Cherries, Raspberries and Strawberries  
 • Added vanilla fuel values to lignite and bituminous coal, making it possible to burn them in a TC solid fuel heater  
 • Added TC and/or TFC melting recipes for some vanilla tools and armor that had none previously, as well as for Compressed Iron Armor  
+• Increased yield of the Lapis to Prismarine recipe by 4x
 • Made the extra Redstone Torch recipes (that were intended for lategame) produce a lot more torches  
 • Added an extra Arc Furnace recipe for wrought iron. You can now make raw blooms from charcoal, if you can't use coke coal to make wrought iron ingots directly!  
 • Added recipes for TC Slime Vines for building/decoration purposes  
+• Osmium nuggets can now be rarely obtained from washing certain gems. This makes UV boxes obtainable without a Netherite drill that is needed to start excavating osmium-fluorite veins  
 
 ### Fixes
 • Fixed some ore veins not spawning surface samples due to having typos in registry definition  
 • Fixed some recipes allowing rotten ingredients  
-• Fixed the Plant Fiber recipe for Dead Torches becoming very, very expensive in one of the 1.6.x updates. Also made dead torches cheaper across the board  
 • Fixed recipes for repairing Water Flasks being a shaped recipe instead of a shapeless one  
 • Fixed some sluicing recipes for Crushed Gemstones missing output items  
 • Made item despawn protection for sluices more reliable: closing and re-opening the world in singleplayer (or the server restarting in multiplayer) no longer removes protection from dropped items. Just as a reminder, items that can be sluiced and that are on top of a sluice never despawn! Sluicing outputs still despawn, and need something like a hopper.  
