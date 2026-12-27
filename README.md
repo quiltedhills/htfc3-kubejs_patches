@@ -19,6 +19,7 @@ If something goes wrong, please feel free to reach out to me (Air) and ask for h
 • You can find Basalt Gravel in the Nether now! Should hopefully make early Tinkers' smoother  
 • Fixed making Compressed Iron Ingots with explosions having lower success rate than what is displayed  
 • Fixed the Survey Results crash  
+• Increased IE Buzzsaw's tool speed by 3x  
 • Falling blocks (like dirt or gravel or cobble) will no longer destroy Mekanism and PNC machinery when falling on top of them  
 • Added lategame Mekanism processing for all metal types. This was previously only available to specific metals!  
 • Nutritional Paste now works with TFC's hunger system. You can now mostly forgo eating normal food in lategame now!  
@@ -92,6 +93,7 @@ Full changelogs (each section is roughly ordered by modpack progression):
 • Fixed sequenced recipes for metal AdChimneys blocks, RS processors  
 • Made the pressure chamber recipe for Basins more useful  
 • Fixed some IE sawmill recipes giving more lumber than intended  
+• Fixed everything wrong with IE buzzsaws, including abnormally low toolspeed and the rockcutter blade not being useful  
 • Fixed game crashes related to viewing Survey Results from locating crude oil veins  
 • Removed a wild Empty Bullet Casing recipe that accidentally made its way into the modpack  
 • Made the Chicken Feeds from Mob Grinding Utils work with TFC chickens  

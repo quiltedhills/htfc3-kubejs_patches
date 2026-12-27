@@ -1,4 +1,9 @@
 onEvent('jei.information', event => {
+    event.add([/^tfc:rock\/raw\/(?!.*(?:(slab|stairs|wall)))/, 'immersiveengineering:buzzsaw', 'immersiveengineering:rockcutter'], [
+        "Normally, obtaining raw stone needs you to remove all adjacent blocks to have it pop out as an item, as described in the TFC guidebook.",
+        "An IE Buzzsaw with a Rockcutter blade allows you to mine them directly as if with silk touch!",
+        "Actual silk touch, like the enchantment or the Tinkers' Silky Cloth tool modifier, does not impact TFC blocks."
+    ])
     event.add([/^tfc:drying_bricks\//, /^tfc:mud_brick\//], [
         "Mud bricks can be dried by placing them on the ground and waiting for a full day.",
         "See the TFC Guidebook for more info!"

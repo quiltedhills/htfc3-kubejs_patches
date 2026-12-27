@@ -1552,7 +1552,8 @@ function convertNumber(num) {
         }
     })
     tooltip.addAdvanced('immersiveengineering:rockcutter', (item, advanced, text) => {
-        text.add(1, [Text.gold('When equipped on a buzzsaw, allows '), Text.yellow('directly extracting TFC raw stone '), Text.gold('!')])
+        text.add(1, [Text.gold('When equipped on a buzzsaw')])
+        text.add(2, [Text.gold('allows '), Text.yellow('directly harvesting raw stone'), Text.gold('!')])
     })
     tooltip.addAdvanced('tfc:rock/gravel/basalt', (item, advanced, text) => {
         text.add(1, [Text.gold('Frequently spawns in the Nether!')])

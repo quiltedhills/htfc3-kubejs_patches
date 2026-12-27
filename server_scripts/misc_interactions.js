@@ -98,7 +98,6 @@ onEvent('block.right_click', event => {
         event.player.setStatusMessage('This block only accepts Brass Meshes!')
         event.cancel()
     }
-    event.player.rayTrace().block
 })
 
 onEvent('player.inventory.opened', event => {
