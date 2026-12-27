@@ -83,6 +83,7 @@ Full changelogs (each section is roughly ordered by modpack progression):
 ### Fixes
 • Fixed some ore veins not spawning surface samples due to having typos in registry definition  
 • Fixed some recipes allowing rotten ingredients  
+• Fixed the Plant Fiber recipe for Dead Torches becoming very, very expensive in one of the 1.6.x updates. Also made dead torches cheaper across the board  
 • Fixed recipes for repairing Water Flasks being a shaped recipe instead of a shapeless one  
 • Fixed some sluicing recipes for Crushed Gemstones missing output items  
 • Made item despawn protection for sluices more reliable: closing and re-opening the world in singleplayer (or the server restarting in multiplayer) no longer removes protection from dropped items. Just as a reminder, items that can be sluiced and that are on top of a sluice never despawn! Sluicing outputs still despawn, and need something like a hopper.  

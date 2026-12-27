@@ -2,14 +2,20 @@
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     {
+      "tag": "forge:wax/beeswax"
+    },
+    {
       "tag": "forge:rods/wooden"
     },
     {
-      "tag": "forge:wax/beeswax"
+      "tag": "forge:rods/wooden"
+    },
+    {
+      "tag": "forge:rods/wooden"
     }
   ],
   "result": {
     "item": "tfc:dead_torch",
-    "count": 2
+    "count": 6
   }
 }
