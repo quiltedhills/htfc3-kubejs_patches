@@ -90,6 +90,7 @@ Full changelogs (each section is roughly ordered by modpack progression):
 • Fixed applying respirator filters via crafting table causing a crash  
 • Fixed some TC tool parts melting into more metal than what they are made from  
 • Fixed sequenced recipes for metal AdChimneys blocks, RS processors  
+• Made the pressure chamber recipe for Basins more useful  
 • Fixed some IE sawmill recipes giving more lumber than intended  
 • Fixed game crashes related to viewing Survey Results from locating crude oil veins  
 • Removed a wild Empty Bullet Casing recipe that accidentally made its way into the modpack  

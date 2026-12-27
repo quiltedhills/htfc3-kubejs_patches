@@ -67,6 +67,6 @@ onEvent('recipes', event => {
             return Item.of(info.primaryItem) // Make a new repaired flask
         })
 
-        // I really really really wanted to merge these two repairing recipes into one but it just wouldn't work ;-;
+        // I really really really wanted to merge these two into one recipe but it just wouldn't work ;-;
     })
 })

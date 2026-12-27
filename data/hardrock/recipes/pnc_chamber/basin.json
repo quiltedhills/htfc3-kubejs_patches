@@ -2,21 +2,21 @@
   "type": "pneumaticcraft:pressure_chamber",
   "inputs": [
     {
-      "item": "exnihilosequentia:stone_barrel"
+      "type": "pneumaticcraft:stacked_item",
+      "tag": "forge:double_sheets",
+      "count": 3
     },
     {
       "type": "pneumaticcraft:stacked_item",
-      "tag": "forge:sheets",
+      "item": "tfc:powder/flux",
       "count": 2
-    },
-    {
-      "item": "tfc:powder/flux"
     }
   ],
   "pressure": 3.0,
   "results": [
     {
-      "item": "create:basin"
+      "item": "create:basin",
+      "count": 2
     }
   ]
 }

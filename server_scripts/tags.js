@@ -2507,11 +2507,14 @@ onEvent('tags.items', event => {
     event.add('forge:raw_materials/emerald', ['createoreexcavation:raw_emerald'])
     event.add('forge:raw_materials/redstone', ['createoreexcavation:raw_redstone'])
     event.add('forge:tallow_source', ['tfc:blubber', 'minecraft:rotten_flesh'])
-    event.add('forge:berries', [
+    event.add('forge:berries/red', [
         'tfc:food/cranberry',
-        'tfc:food/bunchberry',
         'tfc:food/strawberry',
         'tfc:food/raspberry',
+    ])
+    event.add('forge:berries', [
+        '#forge:berries/red',
+        'tfc:food/bunchberry',
         'tfc:food/wintergreen_berry',
         'tfc:food/blackberry',
         'tfc:food/blueberry'

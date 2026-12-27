@@ -53,8 +53,11 @@ onEvent('block.right_click', event => {
     // Disable uncrafting tables completely
     if (event.block.id == 'twilightforest:uncrafting_table') event.cancel()
 
-    // Prevent mechanical belt dupe involving this specific wrench
-    if (event.item.id == 'refinedstorage:wrench' && event.block.id == 'create:belt') event.cancel()
+	// Prevent mechanical belt dupe involving tools that try to rotate blocks
+	if (event.block.id == 'create:belt' && (
+		event.item.id == 'refinedstorage:wrench'
+		|| event.item.id == 'immersiveengineering:hammer'
+	)) event.cancel()
 
     // Prevent tanner exploit that lets you turn raw hide directly into leather
     if (event.item.id == 'minecraft:shears' && /^butchersdelight:rack/.test(event.block.id)) event.cancel()
