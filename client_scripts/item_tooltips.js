@@ -1575,4 +1575,7 @@ function convertNumber(num) {
         text.add(1, [Text.red('Cannot be cooked directly!')])
         text.add(2, [Text.gold('Has to be cut into smaller pieces with a knife first')])
     })
+    tooltip.addAdvanced(/^twilightforest:charm_of_keeping/, (item, advanced, text) => {
+        text.add(1, [Text.red('Made unobtainable due to causing dupe glitches')])
+    })
 })

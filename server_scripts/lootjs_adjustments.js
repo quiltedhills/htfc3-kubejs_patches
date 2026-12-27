@@ -6,9 +6,18 @@ onEvent("lootjs", (event) => {
         .replaceLoot("minecraft:beetroot_seeds", "tfc:seeds/beet", true)
         .replaceLoot("minecraft:melon_seeds", "tfc:seeds/melon", true)
         .replaceLoot("minecraft:pumpkin_seeds", "tfc:seeds/pumpkin", true)
+
         .replaceLoot('minecraft:iron_ingot', 'tfc:metal/ingot/wrought_iron', true)
         .replaceLoot('minecraft:gold_ingot', 'tfc:metal/ingot/gold', true)
-    event.addLootTableModifier("minecraft:gameplay/cat_morning_gift")
+
+        // Remove charms of keeping because they are prone to causing dupes
+        .replaceLoot('twilightforest:charm_of_keeping_1', 'minecraft:golden_apple', true)
+        .replaceLoot('twilightforest:charm_of_keeping_2', 'minecraft:enchanted_golden_apple', true)
+        .replaceLoot('twilightforest:charm_of_keeping_3', 'minecraft:totem_of_undying', true) // Totem is technically worse than notch but I'm not even sure if T3 charms can be found naturally
+
+
+
+        event.addLootTableModifier("minecraft:gameplay/cat_morning_gift")
         .removeLoot(ItemFilter.ALWAYS_TRUE)
         .pool((pool) => {
             pool.rolls(1)
