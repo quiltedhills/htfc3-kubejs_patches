@@ -15,7 +15,8 @@ If something goes wrong, please feel free to reach out to me (Air) and ask for h
 
 # Changelogs / differences from 1.6.3
 ### Important changes ("TL;DR")
-• Fixed Lapis, Diamond and Emerald veins not spawning surface samples
+• Fixed Lapis, Diamond and Emerald veins not spawning surface samples  
+• You can find Basalt Gravel in the Nether now! Should hopefully make early Tinkers' smoother  
 • Fixed making Compressed Iron Ingots with explosions having lower success rate than what is displayed  
 • Fixed the Survey Results crash  
 • Falling blocks (like dirt or gravel or cobble) will no longer destroy Mekanism and PNC machinery when falling on top of them  
@@ -54,6 +55,7 @@ Full changelogs (each section is roughly ordered by modpack progression):
 • Made all recipes that want only Glue or only Slime Balls accept either of the two  
 • Added additional TFC alloying recipes for some complex metals to help reduce conflicts (like making Black Bronze accept Electrum instead of specifically Gold and Silver)  
 • Made various cakes not eatable directly, instead having you cut a slice off, to kind of combat block food not restoring any hunger  
+• Basalt Gravel now replaces a large amount of Vanilla Gravel in the Nether  
 • Tweaked the Grout mixer recipe to not consume excessive amounts of basalt gravel. Now, instead of needing any gravel and basalt gravel, it needs any non-basalt gravel and basalt gravel  
 • Added IE Crusher recipes to make Flux from blocks of Cobblestone  
 • Made a custom implementation for Explosion Crafting to combat a bug in base PNC where output rates are rounded down and otherwise wrong  
