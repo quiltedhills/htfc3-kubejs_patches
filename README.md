@@ -63,6 +63,7 @@ Full changelogs (each section is roughly ordered by modpack progression):
 • Added TFC armor resistance values to the Pneumatic Suit and the Mekasuit  
 • Made all PNC and Mekanism blocks resistant to falling blocks  
 • Made Ethylene from Immersive Petroleum and Mekanism cross-compatible  
+• Osmium nuggets can now be rarely obtained from washing certain gems. This makes UV boxes obtainable without a Netherite drill that is needed to start excavating osmium-fluorite veins  
 
 ### Balancing
 • Made the Supplementaries Soap recipe accept more blubber  

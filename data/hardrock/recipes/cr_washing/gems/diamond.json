@@ -23,6 +23,10 @@
     {
       "item": "mekanism:dust_coal",
       "chance": 0.25
+    },
+    {
+      "item": "mekanism:nugget_osmium",
+      "chance": 0.10
     }
   ]
 }
