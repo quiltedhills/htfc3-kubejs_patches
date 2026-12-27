@@ -1558,4 +1558,21 @@ function convertNumber(num) {
     tooltip.addAdvanced('tfc:rock/gravel/basalt', (item, advanced, text) => {
         text.add(1, [Text.gold('Frequently spawns in the Nether!')])
     })
+    tooltip.addAdvanced([
+        'butchersdelightfoods:beefribs',
+        'butchersdelightfoods:legcow',
+        'butchersdelightfoods:beeftenderloin',
+        'butchersdelightfoods:sheepshank',
+        'butchersdelightfoods:sheeprack',
+        'butchersdelightfoods:sheeploin',
+        'butchersdelightfoods:ham',
+        'butchersdelightfoods:porkloin',
+        'butchersdelightfoods:porkribs',
+        'butchersdelightfoods:goat_shank',
+        'butchersdelightfoods:goatrack',
+        'butchersdelightfoods:goat_loin'
+    ], (item, advanced, text) => {
+        text.add(1, [Text.red('Cannot be cooked directly!')])
+        text.add(2, [Text.gold('Has to be cut into smaller pieces with a knife first')])
+    })
 })

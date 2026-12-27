@@ -39,6 +39,7 @@ Full changelogs (each section is roughly ordered by modpack progression):
 
 ### Documentation / Meta
 • Various bug fixes for the Quests tab  
+• Added a tooltip to large meats hinting at using a knife before cooking  
 • Changed the default TFC Client configs to display the health bar as TFC health instead of vanilla hearts. This means that nutrition's effects (average nutrients and not unique foods) will be displayed!  
 • Reorganized tags for blocks that tornadoes can pull through. You can now search `$tornado_grab` in JEI to get a full list! Previously that would only display some of the blocks that are affected by tornadoes  
 • Renamed the vanilla Loom to "Banner Loom" to reduce ambiguity with TFC looms  
