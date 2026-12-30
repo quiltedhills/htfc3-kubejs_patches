@@ -73,6 +73,7 @@ Full changelogs (each section is roughly ordered by modpack progression):
 • Made Manure compostable  
 • Changed recipe for Hose Nozzles to require anvil work  
 • Removed a Jute Fiber recipe that used Flax  
+• PNC Sourdough bread can now be used for soups  
 • Made the Cake recipe also accept Cherries, Raspberries and Strawberries  
 • Added vanilla fuel values to lignite and bituminous coal, making it possible to burn them in a TC solid fuel heater  
 • Added TC and/or TFC melting recipes for some vanilla tools and armor that had none previously, as well as for Compressed Iron Armor  

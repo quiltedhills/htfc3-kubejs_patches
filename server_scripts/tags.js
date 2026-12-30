@@ -549,6 +549,7 @@ onEvent('tags.items', event => {
         'firmalife:food/toast',
         'firmalife:food/corn_tortilla',
         'farmersdelight:raw_pasta',
+        'pneumaticcraft:sourdough_bread',
         // dairy
         '#firmalife:foods/cheeses',
         'firmalife:food/shredded_cheese',
