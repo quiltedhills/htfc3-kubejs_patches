@@ -228,6 +228,7 @@ onEvent('recipes', event => {
         {id: 'tconstruct:smeltery/casting/metal/iron/wire_gold_cast'},
         {id: 'tconstruct:smeltery/casting/metal/iron/wire_sand_cast'},
         {id: 'create:mixing/brass_ingot'},
+        {id: 'create:crafting/appliances/slime_ball'},
         {id: 'exnihilosequentia:heat/ens_wall_torch'},
         {id: 'firmalife:crafting/drying_mat'},
         {id: 'immersivepetroleum:arcfurnace/steel'},
