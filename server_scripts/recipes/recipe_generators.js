@@ -29,7 +29,7 @@ const wood_types = ['acacia', 'ash', 'aspen', 'birch', 'blackwood', 'chestnut',
                     'douglas_fir', 'hickory', 'kapok', 'maple', 'oak', 'palm', 'pine',
                     'rosewood', 'sequoia', 'spruce', 'sycamore', 'white_cedar', 'willow']
 
-let artificial_ore = (event, rock_type, ore_item, output, recipe_id) => {
+function make_ore_block(event, rock_type, ore_item, output, recipe_id) {
     event.recipes.create.compacting(output,
         [
             Item.of(ore_item),
@@ -48,7 +48,7 @@ let artificial_ore = (event, rock_type, ore_item, output, recipe_id) => {
     event.recipes.mekanismCrushing(ore_item, output).id(`kubejs:ore_block_crushing/mekanism/${recipe_id}`)
 }
 
-let gravel_deposit = (event, rock_type, ore_item, output, recipe_id) => {
+function make_gravel_deposit(event, rock_type, ore_item, output, recipe_id) {
     event.recipes.create.mixing(output,
         [
             Item.of(ore_item),
@@ -63,17 +63,88 @@ let gravel_deposit = (event, rock_type, ore_item, output, recipe_id) => {
         .id(`kubejs:gravel_deposit/combiner/${recipe_id}`)
 }
 
+function sift_gravel_deposit(event, rock_type, ore_item, input, recipe_id) {
+    event.custom({
+        type: 'createsifter:sifting',
+        ingredients: [
+            Ingredient.of(input).toJson(),
+            Ingredient.of('createsifter:brass_mesh').toJson()
+        ],
+        results: [
+            Item.of(ore_item).withChance(0.55),
+            Item.of(`tfc:rock/loose/${rock_type}`).withChance(0.5 * (1 - 0.55)),
+            Item.of(deposit_gem(rock_type)).withChance(0.04 * (1 - 0.55) * (1 - 0.5)),
+        ],
+        processingTime: 500
+    }).id(`kubejs:gravel_deposit/sifting/${recipe_id}`)
+}
+
+const deposit_gem = (rock_type) => {
+    switch (rock_type) {
+        case 'andesite':
+        case 'basalt':
+        case 'dacite':
+        case 'phyllite':
+        case 'rhyolite':
+        case 'schist':
+        case 'slate':
+            return 'tfc:ore/pyrite'
+    
+        case 'chalk':
+            return 'tfc:ore/sapphire'
+        
+        case 'chert':
+            return 'tfc:ore/ruby'
+        
+        case 'claystone':
+        case 'dolomite':
+            return 'tfc:ore/amethyst'
+        
+        case 'conglomerate':
+            return 'tfc:ore/lignite' // huh!
+        
+        case 'diorite':
+            return 'tfc:ore/emerald'
+        
+        case 'gabbro':
+            return 'tfc:ore/diamond'
+        
+        case 'gneiss':
+            return 'tfc:ore/gypsum'
+        
+        case 'granite':
+            return 'tfc:ore/topaz'
+        
+        case 'limestone':
+        case 'marble':
+            return 'tfc:ore/lapis_lazuli'
+
+        case 'quartzite':
+            return 'tfc:ore/opal'
+        
+        case 'shale':
+            return 'tfc:ore/borax'
+    }
+}
+
+
+
 onEvent('recipes', event => {
     rock_types.forEach(rock => {
         minerals.forEach(mineral => {
-            artificial_ore(event, rock,
+            make_ore_block(event, rock,
                 `tfc:ore/${mineral}`,
                 `tfc:ore/${mineral}/${rock}`,
                 `${mineral}/${rock}`
             )
         })
         gravel_ores.forEach(metal => {
-            gravel_deposit(event, rock,
+            make_gravel_deposit(event, rock,
+                `tfc:ore/small_${metal}`,
+                `tfc:deposit/${metal}/${rock}`,
+                `${metal}/${rock}`
+            )
+            sift_gravel_deposit(event, rock,
                 `tfc:ore/small_${metal}`,
                 `tfc:deposit/${metal}/${rock}`,
                 `${metal}/${rock}`
@@ -81,14 +152,14 @@ onEvent('recipes', event => {
         })
         ore_grades.forEach(grade => {
             metals.forEach(metal => {
-                artificial_ore(event, rock,
+                make_ore_block(event, rock,
                     `tfc:ore/${grade}_${metal}`,
                     `tfc:ore/${grade}_${metal}/${rock}`,
                     `${metal}_${grade}/${rock}`
                 )
             })
             non_tfc_metals.forEach(([metal, mod]) => {
-                artificial_ore(event, rock,
+                make_ore_block(event, rock,
                     `${mod}:ore/${grade}_${metal}`,
                     `${mod}:ore/${grade}_${metal}/${rock}`,
                     `${metal}_${grade}/${rock}`

@@ -45,6 +45,7 @@ Full changelogs (each section is roughly ordered by modpack progression):
 • Renamed the vanilla Loom to "Banner Loom" to reduce ambiguity with TFC looms  
 • Added JEI info pages for Bloomeries and Blast Furnaces containing additional info and tips  
 • Removed JEI entries for TC's potion buckets  
+• Added sifting recipes for riverbed reposits, which are likely not practical but serve as a way of documenting the loot tables  
 
 ### Quality of Life
 • Lowered required temperature for some TFC pot water boiling recipes from like 500C to 100C, making them work with Peat and making them trigger earlier  
