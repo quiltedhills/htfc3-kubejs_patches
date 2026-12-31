@@ -1,8 +1,8 @@
 {
-  "type": "create:splashing",
+  "type": "create:sandpaper_polishing",
   "ingredients": [
     {
-      "tag": "tfc:rock/raw"
+      "tag": "tfc:rock/smooth"
     }
   ],
   "results": [
