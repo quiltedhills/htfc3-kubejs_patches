@@ -20,17 +20,13 @@
       "item": "minecraft:glowstone_dust"
     },
     {
-      "item": "securitycraft:reinforced_glass"
-    },
-    {
-      "fluid": "tconstruct:blazing_blood",
-      "nbt": {},
-      "amount": 25
+      "tag": "forge:glass"
     }
   ],
   "results": [
     {
       "item": "minecraft:glowstone"
     }
-  ]
+  ],
+  "heatRequirement": "superheated"
 }
