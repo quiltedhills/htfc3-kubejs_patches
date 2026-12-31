@@ -41,7 +41,7 @@ Full changelogs (each section is roughly ordered by modpack progression):
 • Various bug fixes for the Quests tab  
 • Added a tooltip to large meats hinting at using a knife before cooking  
 • Changed the default TFC Client configs to display the health bar as TFC health instead of vanilla hearts. This means that nutrition's effects (average nutrients and not unique foods) will be displayed!  
-• Reorganized tags for blocks that tornadoes can pull through. You can now search `$tornado_grab` in JEI to get a full list! Previously that would only display some of the blocks that are affected by tornadoes  
+• Reorganized tags for blocks that tornadoes can pull through. You can now search `$tornado_grab` in JEI to get a full list! Previously that would display only some of the blocks that are affected by tornadoes  
 • Renamed the vanilla Loom to "Banner Loom" to reduce ambiguity with TFC looms  
 • Added JEI info pages for Bloomeries and Blast Furnaces containing additional info and tips  
 • Removed JEI entries for TC's potion buckets  
@@ -69,13 +69,13 @@ Full changelogs (each section is roughly ordered by modpack progression):
 • Made Ethylene from Immersive Petroleum and Mekanism cross-compatible  
 
 ### Balancing
-• Fixed the Plant Fiber recipe for Dead Torches becoming very, very expensive in one of the 1.6.x updates. Also made dead torches cheaper across the board  
+• Fixed the Plant Fiber recipe for Unlit Torches becoming very, very expensive in one of the 1.6.x updates. Also made torches cheaper across the board  
 • Made the Supplementaries Soap recipe accept more blubber  
 • Disabled FD's Pumpkin Slices and replaced all recipe usages with TFC's Pumpkin Chunks  
 • Made Manure compostable  
 • Changed recipe for Hose Nozzles to require anvil work  
-• Removed a Jute Fiber recipe that used Flax  
-• PNC Sourdough bread can now be used for soups  
+• Removed a Jute Fiber recipe that used Flax, as Industrial Hemp is already very easy to farm and handles all jute/burlap demands perfectly  
+• Sourdough Bread can now be used for soups  
 • Made the Cake recipe also accept Cherries, Raspberries and Strawberries  
 • Added vanilla fuel values to lignite and bituminous coal, making it possible to burn them in a TC solid fuel heater  
 • Added TC and/or TFC melting recipes for some vanilla tools and armor that had none previously, as well as for Compressed Iron Armor  
@@ -83,16 +83,17 @@ Full changelogs (each section is roughly ordered by modpack progression):
 • Made the Glowstone Block recipe less annoying  
 • Changed recipes for all upgrades of the PNC Fluid Tanks to make them more worthwhile  
 • Made the extra Redstone Torch recipes (that were intended for lategame) produce a lot more torches  
+• Removed buckets from Amadron trades  
 • Added an extra Arc Furnace recipe for wrought iron. You can now make raw blooms from charcoal, if you can't use coke coal to make wrought iron ingots directly!  
 • Added recipes for TC Slime Vines for building/decoration purposes  
-• Osmium nuggets can now be rarely obtained from washing certain gems. This makes UV boxes obtainable without a Netherite drill that is needed to start excavating osmium-fluorite veins  
+• Osmium nuggets can now be rarely obtained from washing certain gems. This makes UV boxes obtainable without a Netherite drill that is otherwise needed to start excavating osmium-fluorite veins  
 
 ### Fixes
 • Fixed some ore veins not spawning surface samples due to having typos in registry definition  
 • Fixed some recipes allowing rotten ingredients  
 • Fixed recipes for repairing Water Flasks being a shaped recipe instead of a shapeless one  
 • Fixed some sluicing recipes for Crushed Gemstones missing output items  
-• Made item despawn protection for sluices more reliable: closing and re-opening the world in singleplayer (or the server restarting in multiplayer) no longer removes protection from dropped items. Just as a reminder, items that can be sluiced and that are on top of a sluice never despawn! Sluicing outputs still despawn, and need something like a hopper.  
+• Made item despawn protection for sluices more reliable: closing and re-opening the world in singleplayer (or the server restarting in multiplayer) no longer removes protection from dropped items. Just as a reminder, items that can be sluiced and that are on top of a sluice never despawn! Sluicing outputs still despawn, and need something like a hopper  
 • Fixed Supplementaries' Ash not being a valid alternative to TFC's Wood Ash  
 • Disabled duplicate Bamboo-related blocks from Macaw's TFC AIO  
 • Fixed Chisel Stations being unbreakable  
@@ -101,7 +102,7 @@ Full changelogs (each section is roughly ordered by modpack progression):
 • Fixed sequenced recipes for metal AdChimneys blocks, RS processors  
 • Made the pressure chamber recipe for Basins more useful  
 • Fixed some IE sawmill recipes giving more lumber than intended  
-• Fixed everything wrong with IE buzzsaws, including abnormally low toolspeed and the rockcutter blade not being useful  
+• Fixed everything wrong with IE Buzzsaws, including abnormally low mining speed and the Rockcutter Blade upgrade not being useful  
 • Fixed game crashes related to viewing Survey Results from locating crude oil veins  
 • Removed a wild Empty Bullet Casing recipe that accidentally made its way into the modpack  
-• Made the Chicken Feeds from Mob Grinding Utils work with TFC chickens  
+• Made the various Chicken Feeds from Mob Grinding Utils work with TFC chickens  
