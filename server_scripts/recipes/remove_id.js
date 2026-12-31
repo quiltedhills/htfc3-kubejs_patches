@@ -20,8 +20,6 @@ onEvent('recipes', event => {
         {id: 'farmersdelight:mixed_salad'},
         {id: 'farmersdelight:cooking/cooked_rice'},
 
-        {id: 'mekanism:module_nutritional_injection_unit'},
-        {id: 'mekanism:canteen'},
         {id: /^coffee_delight:cooking\/mag\//},
         {id: /^farmersrespite:brewing\/(strong|long)/},
         {id: 'coffee_delight:cutting/coffee_beans'},
