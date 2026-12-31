@@ -1,0 +1,10 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {"item": "minecraft:string"},
+  "transitionalItem": {"item": "createdeco:iron_mesh_fence"},
+  "sequence": [
+    {"type": "create:deploying", "ingredients": [{"item": "createdeco:iron_mesh_fence"}, {"item": "minecraft:string"}], "results": [{"item": "createdeco:iron_mesh_fence"}]}
+  ],
+  "results": [{"item": "tfc:silk_cloth", "count":1}],
+  "loops": 23
+}

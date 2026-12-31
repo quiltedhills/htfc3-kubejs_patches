@@ -56,6 +56,7 @@ Full changelogs (each section is roughly ordered by modpack progression):
 • Made it possible to ignite Dead Torches by right-clicking a fueled Blaze Burner with them in hand  
 • Made all recipes that want only Glue or only Slime Balls accept either of the two  
 • Added additional TFC alloying recipes for some complex metals to help reduce conflicts (like making Black Bronze accept Electrum instead of specifically Gold and Silver)  
+• Added extra deployer-based recipes for TFC loom stuff  
 • Made various cakes not eatable directly, instead having you cut a slice off, to kind of combat block food not restoring any hunger  
 • Basalt Gravel now replaces a large amount of Vanilla Gravel in the Nether  
 • Tweaked the Grout mixer recipe to not consume excessive amounts of basalt gravel. Now, instead of needing any gravel and basalt gravel, it needs any non-basalt gravel and basalt gravel  

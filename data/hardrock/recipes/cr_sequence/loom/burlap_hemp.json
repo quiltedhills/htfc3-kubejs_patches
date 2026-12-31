@@ -1,0 +1,10 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {"item": "immersiveengineering:hemp_fiber"},
+  "transitionalItem": {"item": "htm:plant_string"},
+  "sequence": [
+    {"type": "create:deploying", "ingredients": [{"item": "htm:plant_string"}, {"item": "immersiveengineering:hemp_fiber"}], "results": [{"item": "immersiveengineering:hemp_fiber"}]}
+  ],
+  "results": [{"item": "tfc:burlap_cloth", "count":1}],
+  "loops": 31
+}

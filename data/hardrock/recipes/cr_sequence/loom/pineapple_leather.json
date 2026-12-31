@@ -1,0 +1,10 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {"item": "firmalife:pineapple_yarn"},
+  "transitionalItem": {"item": "createdeco:andesite_mesh_fence"},
+  "sequence": [
+    {"type": "create:deploying", "ingredients": [{"item": "createdeco:andesite_mesh_fence"}, {"item": "firmalife:pineapple_yarn"}], "results": [{"item": "createdeco:andesite_mesh_fence"}]}
+  ],
+  "results": [{"item": "firmalife:pineapple_leather", "count":1}],
+  "loops": 15
+}

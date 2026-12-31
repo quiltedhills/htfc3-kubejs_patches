@@ -1,0 +1,10 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {"item": "tfc:jute_fiber"},
+  "transitionalItem": {"item": "htm:plant_string"},
+  "sequence": [
+    {"type": "create:deploying", "ingredients": [{"item": "htm:plant_string"}, {"item": "tfc:jute_fiber"}], "results": [{"item": "htm:plant_string"}]}
+  ],
+  "results": [{"item": "tfc:burlap_cloth", "count":1}],
+  "loops": 5
+}

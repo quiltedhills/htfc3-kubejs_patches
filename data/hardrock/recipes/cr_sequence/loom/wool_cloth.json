@@ -1,0 +1,10 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {"item": "tfc:wool_yarn"},
+  "transitionalItem": {"item": "createdeco:iron_mesh_fence"},
+  "sequence": [
+    {"type": "create:deploying", "ingredients": [{"item": "createdeco:iron_mesh_fence"}, {"item": "tfc:wool_yarn"}], "results": [{"item": "createdeco:iron_mesh_fence"}]}
+  ],
+  "results": [{"item": "tfc:wool_cloth", "count":1}],
+  "loops": 15
+}

@@ -1,0 +1,10 @@
+{
+  "type": "createaddition:rolling",
+  "input": {
+    "item": "tfc:wool_cloth"
+  },
+  "result": {
+    "item": "minecraft:white_wool",
+    "count": 2
+  }
+}
