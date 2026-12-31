@@ -132,4 +132,8 @@ onEvent('jei.information', event => {
         ' ',
         "Flax is a very potent source of string, although silkworm farming is still plenty for most purposes."
     ])
+    event.add('minecraft:cod_bucket', [
+        "Sometimes sold on Amadron...",
+        "You weren't buying these just to get a bunch of cheap buckets, were you?"
+    ])
 })
