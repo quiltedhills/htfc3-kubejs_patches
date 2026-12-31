@@ -78,7 +78,8 @@ Full changelogs (each section is roughly ordered by modpack progression):
 • Made the Cake recipe also accept Cherries, Raspberries and Strawberries  
 • Added vanilla fuel values to lignite and bituminous coal, making it possible to burn them in a TC solid fuel heater  
 • Added TC and/or TFC melting recipes for some vanilla tools and armor that had none previously, as well as for Compressed Iron Armor  
-• Increased yield of the Lapis to Prismarine recipe by 4x
+• Increased yield of the Lapis to Prismarine recipe by 4x  
+• Changed recipes for all upgrades of the PNC Fluid Tanks to make them more worthwhile  
 • Made the extra Redstone Torch recipes (that were intended for lategame) produce a lot more torches  
 • Added an extra Arc Furnace recipe for wrought iron. You can now make raw blooms from charcoal, if you can't use coke coal to make wrought iron ingots directly!  
 • Added recipes for TC Slime Vines for building/decoration purposes  

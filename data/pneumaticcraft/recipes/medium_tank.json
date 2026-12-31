@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RMR",
+    "PTP",
+    "GtG"
+  ],
+  "key": {
+    "T": {
+      "type": "forge:nbt",
+      "item": "pneumaticcraft:small_tank",
+      "count": 1
+    },
+    "M": {
+      "tag": "forge:sheets/gold"
+    },
+    "R": {
+      "tag": "forge:rods/gold"
+    },
+    "P": {
+      "item": "pneumaticcraft:pressure_tube"
+    },
+    "G": {
+      "item": "pneumaticcraft:pressure_chamber_glass"
+    },
+    "t": {
+      "item": "immersiveengineering:metal_barrel"
+    }
+  },
+  "result": {
+    "item": "pneumaticcraft:medium_tank"
+  }
+}

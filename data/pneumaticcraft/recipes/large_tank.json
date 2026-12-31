@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GMG",
+    "PTP",
+    "GMG"
+  ],
+  "key": {
+    "T": {
+      "type": "forge:nbt",
+      "item": "pneumaticcraft:medium_tank",
+      "count": 1
+    },
+    "M": {
+      "tag": "forge:sheets/blue_steel"
+    },
+    "P": {
+      "item": "pneumaticcraft:plastic"
+    },
+    "G": {
+      "item": "mekanism:structural_glass"
+    }
+  },
+  "result": {
+    "item": "pneumaticcraft:large_tank"
+  }
+}

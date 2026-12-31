@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GDG",
+    "PTP",
+    "GDG"
+  ],
+  "key": {
+    "T": {
+      "type": "forge:nbt",
+      "item": "pneumaticcraft:large_tank",
+      "count": 1
+    },
+    "P": {
+      "item": "pneumaticcraft:reinforced_air_canister"
+    },
+    "G": {
+      "item": "mekanismgenerators:reactor_glass"
+    },
+    "D": {
+      "item": "mekanism:dynamic_tank"
+    }
+  },
+  "result": {
+    "item": "pneumaticcraft:huge_tank"
+  }
+}
