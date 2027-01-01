@@ -96,6 +96,11 @@ onEvent('block.right_click', event => {
         event.player.setStatusMessage('This block only accepts Brass Meshes!')
         event.cancel()
     }
+
+    // Prevent using rubberwood logs as Firmalife oven fuel
+    if (event.item.id == 'myrtrees:rubberwood_log' && event.block.id.contains('oven')) {
+        event.cancel()
+    }
 })
 
 onEvent('player.inventory.opened', event => {
