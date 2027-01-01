@@ -11,11 +11,6 @@
       "type": "minecraft:regeneration",
       "duration": 300,
       "chance": 0.50
-    },
-    {
-      "type": "minecraft:health_boost",
-      "duration": 300,
-      "chance": 0.15
     }
   ],
   "food": {
