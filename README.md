@@ -16,7 +16,6 @@ If something goes wrong, please feel free to reach out to me (Air) and ask for h
 # Changelogs / differences from 1.6.3
 ### Important changes ("TL;DR")
 • Fixed Lapis, Diamond and Emerald veins not spawning surface samples  
-• Added JEI recipes for Sluicing and Panning  
 • You can find Basalt Gravel in the Nether now! Should hopefully make early Tinkers' smoother  
 • Added Create-based recipes for processing grains  
 • Made the Steam Powered boilers cheaper and stronger so they're not hopelessly unviable  
