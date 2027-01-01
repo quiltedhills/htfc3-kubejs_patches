@@ -16,11 +16,14 @@ If something goes wrong, please feel free to reach out to me (Air) and ask for h
 # Changelogs / differences from 1.6.3
 ### Important changes ("TL;DR")
 • Fixed Lapis, Diamond and Emerald veins not spawning surface samples  
+• Added JEI recipes for Sluicing and Panning  
 • You can find Basalt Gravel in the Nether now! Should hopefully make early Tinkers' smoother  
+• Added Create-based recipes for processing grains  
+• Made the Steam Powered boilers cheaper and stronger so they're not hopelessly unviable  
 • Fixed making Compressed Iron Ingots with explosions having lower success rate than what is displayed  
-• Fixed the Survey Results crash  
 • Increased IE Buzzsaw's tool speed by 3x  
 • Falling blocks (like dirt or gravel or cobble) will no longer destroy Mekanism and PNC machinery when falling on top of them  
+• Fixed the Survey Results crash  
 • Added lategame Mekanism processing for all metal types. This was previously only available to specific metals!  
 • Nutritional Paste now works with TFC's hunger system. You can now mostly forgo eating normal food in lategame now!  
 • Various small changes to smooth balancing in some areas  
@@ -74,6 +77,7 @@ Full changelogs (each section is roughly ordered by modpack progression):
 • Disabled FD's Pumpkin Slices and replaced all recipe usages with TFC's Pumpkin Chunks  
 • Made Manure compostable  
 • Changed recipe for Hose Nozzles to require anvil work  
+• Significantly adjusted recipes for all Steam Powered components, as well as the SU production for the steam engines  
 • Removed a Jute Fiber recipe that used Flax, as Industrial Hemp is already very easy to farm and handles all jute/burlap demands perfectly  
 • Sourdough Bread can now be used for soups  
 • Made the Cake recipe also accept Cherries, Raspberries and Strawberries  

@@ -1,7 +1,7 @@
 {
   "type": "tfc:anvil",
   "input": {
-    "tag": "forge:double_sheets/steel"
+    "tag": "forge:sheets/steel"
   },
   "result": {
     "item": "steampowered:steel_large_cogwheel"

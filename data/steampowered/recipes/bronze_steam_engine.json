@@ -1,26 +1,18 @@
 {
-  "type": "create:mechanical_crafting",
+  "type": "minecraft:crafting_shaped",
   "pattern": [
-    "PCB",
-    "PCI",
-    "PCB"
+    " S ",
+    "FBF",
+    " S "
   ],
   "key": {
-    "P": {
+    "S": {
       "tag": "forge:sheets/bronze_any"
     },
     "B": {
-      "tag": "forge:ingots/bronze_any"
+      "item": "tfc:bellows"
     },
-    "I": [
-      {
-        "item": "minecraft:piston"
-      },
-      {
-        "item": "minecraft:sticky_piston"
-      }
-    ],
-    "C": {
+    "F": {
       "item": "create:fluid_pipe"
     }
   },

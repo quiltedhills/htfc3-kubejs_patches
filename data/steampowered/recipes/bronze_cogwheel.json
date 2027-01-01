@@ -4,7 +4,8 @@
     "tag": "forge:sheets/bronze_any"
   },
   "result": {
-    "item": "steampowered:bronze_cogwheel"
+    "item": "steampowered:bronze_cogwheel",
+    "count": 4
   },
   "tier": 2,
   "rules": [

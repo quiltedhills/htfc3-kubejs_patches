@@ -1,27 +1,22 @@
 {
-  "type": "create:mechanical_crafting",
+  "type": "minecraft:crafting_shaped",
   "pattern": [
-    "PCB",
-    "PCI",
-    "PCB"
+    " S ",
+    "VET",
+    " S "
   ],
   "key": {
-    "P": {
-      "tag": "forge:plates/cast_iron"
+    "S": {
+      "tag": "forge:sheets/cast_iron"
     },
-    "B": {
-      "tag": "forge:ingots/cast_iron"
+    "E": {
+      "item": "steampowered:bronze_steam_engine"
     },
-    "I": [
-      {
-        "item": "minecraft:piston"
-      },
-      {
-        "item": "minecraft:sticky_piston"
-      }
-    ],
-    "C": {
-      "item": "create:fluid_pipe"
+    "T": {
+      "tag": "tfc:tuyeres"
+    },
+    "V": {
+      "tag": "create:valve_handles"
     }
   },
   "result": {

@@ -42,32 +42,61 @@ const pollution_filter_map = {
 }
 
 onEvent('item.tooltip', tooltip => {
-    const boilerParts = [
-        ['steampowered:bronze_burner',    'steampowered:bronze_boiler',    'steampowered:bronze_flywheel'],
-        ['steampowered:cast_iron_burner', 'steampowered:cast_iron_boiler', 'steampowered:cast_iron_flywheel'],
-        ['steampowered:steel_burner',     'steampowered:steel_boiler',     'steampowered:steel_flywheel']
-    ]
+    const boilerParts = ['burner', 'boiler', 'flywheel', 'steam_engine']
+    const boilerStats = {
+        bronze: {
+            efficiency: 1,
+            base_su: 758,
+            base_rpm: 32
+        },
+        cast_iron: {
+            efficiency: 1,
+            base_su: 758,
+            base_rpm: 64
+        },
+        steel: {
+            efficiency: 1,
+            base_su: 758,
+            base_rpm: 128
+        }
+    }
 
-    boilerParts.forEach(partSet => {
-        partSet.forEach(part => {
-            tooltip.addAdvanced(part, (item, advanced, text) => {
+    boilerParts.forEach(partKind => {
+        Object.keys(boilerStats).forEach(partMaterial => {
+            const partName = `steampowered:${partMaterial}_${partKind}`
+
+            tooltip.addAdvanced(partName, (item, advanced, text) => {
                 text.add(1, Text.red('Not the same as Steam Engines from base Create!'))
 
                 let missing = ['Boiler', 'Burner', 'Engine', 'Flywheel']
-                console.log(part)
                 for (const thingamajig of missing) {
-                    console.log(`${thingamajig.toLowerCase()}: ${part.includes(thingamajig.toLowerCase())}`)
-                    if (part.includes(thingamajig.toLowerCase())) {
+                    if (partName.includes(thingamajig.toLowerCase())) {
                         missing.splice(missing.indexOf(thingamajig), 1)
-                        console.log(`Spliced: ${missing}`)
                         break
                     }
                 }
-                text.add(2, Text.gold(`Also needs a matching ${missing[0]}, ${missing[1]} and ${missing[2]} to function`))
-                text.add(3, ' ')
+                text.add(2, Text.gold(`Also needs a matching ${missing[0]}, ${missing[1]} and ${missing[2]} to function.`))
+                if (!tooltip.alt) {
+                    text.add(3, [Text.gold('Hold '), Text.yellow('Alt'), Text.gold(' for material stats')])
+                    text.add(4, ' ')
+                }
+                else {
+                    const stats = boilerStats[partMaterial]
+
+                    text.add(3, [Text.gold('Fuel efficiency: '), Text.yellow(`${stats.efficiency}x`)])
+                    text.add(4, [Text.gold('SU capacity: '), Text.yellow(`${stats.base_su * stats.base_rpm}`)])
+                    text.add(5, [Text.gold('Base RPM: '), Text.yellow(`${stats.base_rpm}`)])
+                    text.add(6, ' ')
+                }
             })
         })
     })
+
+    tooltip.addAdvanced(/^steampowered:.+_cogwheel$/, (item, advanced, text) => {
+        text.add(1, Text.gold('Intended for cosmetic purposes!'))
+        text.add(2, Text.gold('Same strength and usages as wooden cogwheels.'))
+    })
+
 
     const pollution_filter_map = {
         'dust': {
@@ -1556,7 +1585,7 @@ function convertNumber(num) {
         text.add(2, [Text.gold('allows '), Text.yellow('directly harvesting raw stone'), Text.gold('!')])
     })
     tooltip.addAdvanced('tfc:rock/gravel/basalt', (item, advanced, text) => {
-        text.add(1, [Text.gold('Frequently spawns in the Nether!')])
+        text.add(1, [Text.gold('Also frequently spawns in the Nether!')])
     })
     tooltip.addAdvanced([
         'butchersdelightfoods:beefribs',

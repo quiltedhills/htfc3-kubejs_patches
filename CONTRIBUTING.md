@@ -6,7 +6,7 @@ This means that once the update is out, there is no longer going to be much happ
 1. Make a Github account and fork this repository with the **Fork** button to create your personal copy that you can freely mess with
 2. Download something that will let you handle git-related things. [Github Desktop](https://desktop.github.com/download/) is pretty beginner-friendly! I also like VS Code's built-in source control feature. You can use whatever you're comfortable with!
 3. Delete everything inside of the `kubejs` folder of your HTFC3 instance
-4. Download and add the the mods from the installation guide section above to your instance's mods folder
+4. If there are any mod changes listed in the installation guide (in the README file), tweak your `mods` folder accordingly as well
 5. (will be using github desktop for this guide)
 - Open Github Desktop and log into your github account
 - Go to File > Clone Repository. Select your forked repository and **make sure to set the local path to be the `kubejs` folder of your instance!**

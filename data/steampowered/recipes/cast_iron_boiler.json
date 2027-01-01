@@ -1,16 +1,16 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "SSS",
-    "SCS",
-    "SCS"
+    "S",
+    "T",
+    "S"
   ],
   "key": {
     "S": {
-      "tag": "forge:plates/cast_iron"
+      "tag": "forge:sheets/cast_iron"
     },
-    "C": {
-      "item": "create:fluid_pipe"
+    "T": {
+      "item": "steampowered:bronze_boiler"
     }
   },
   "result": {

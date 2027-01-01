@@ -1,7 +1,7 @@
 {
   "type": "tfc:anvil",
   "input": {
-    "tag": "forge:double_sheets/cast_iron"
+    "tag": "forge:sheets/cast_iron"
   },
   "result": {
     "item": "steampowered:cast_iron_large_cogwheel"

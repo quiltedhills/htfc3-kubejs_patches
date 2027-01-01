@@ -1,18 +1,19 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "SBS",
-    "CCC"
+    "S",
+    "T",
+    "B"
   ],
   "key": {
     "S": {
-      "tag": "forge:double_sheets/bronze_any"
+      "tag": "forge:sheets/bronze_any"
+    },
+    "T": {
+      "item": "firmalife:cured_oven_bottom"
     },
     "B": {
-      "item": "immersiveengineering:metal_barrel"
-    },
-    "C": {
-      "item": "tfc:fire_bricks"
+      "item": "minecraft:bricks"
     }
   },
   "result": {

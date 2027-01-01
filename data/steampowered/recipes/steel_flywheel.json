@@ -1,81 +1,13 @@
 {
-  "type": "create:sequenced_assembly",
-  "ingredient": {
-    "item": "create:large_cogwheel"
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "steampowered:steel_large_cogwheel"
   },
-  "transitionalItem": {
-    "item": "immersiveengineering:plate_steel"
+  "second_input": {
+    "tag": "forge:double_sheets/steel"
   },
-  "sequence": [
-    {
-      "type": "create:deploying",
-      "ingredients": [
-        {
-          "item": "immersiveengineering:plate_steel"
-        },
-        {
-          "tag": "forge:plates/steel"
-        }
-      ],
-      "results": [
-        {
-          "item": "immersiveengineering:plate_steel"
-        }
-      ]
-    },
-    {
-      "type": "create:deploying",
-      "ingredients": [
-        {
-          "item": "immersiveengineering:plate_steel"
-        },
-        {
-          "tag": "forge:plates/steel"
-        }
-      ],
-      "results": [
-        {
-          "item": "immersiveengineering:plate_steel"
-        }
-      ]
-    },
-    {
-      "type": "create:deploying",
-      "ingredients": [
-        {
-          "item": "immersiveengineering:plate_steel"
-        },
-        {
-          "tag": "forge:plates/steel"
-        }
-      ],
-      "results": [
-        {
-          "item": "immersiveengineering:plate_steel"
-        }
-      ]
-    },
-    {
-      "type": "create:deploying",
-      "ingredients": [
-        {
-          "item": "immersiveengineering:plate_steel"
-        },
-        {
-          "tag": "forge:plates/steel"
-        }
-      ],
-      "results": [
-        {
-          "item": "immersiveengineering:plate_steel"
-        }
-      ]
-    }
-  ],
-  "results": [
-    {
-      "item": "steampowered:steel_flywheel"
-    }
-  ],
-  "loops": 1
+  "tier": 3,
+  "result": {
+    "item": "steampowered:steel_flywheel"
+  }
 }

@@ -1,81 +1,13 @@
 {
-  "type": "create:sequenced_assembly",
-  "ingredient": {
-    "item": "create:large_cogwheel"
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "steampowered:cast_iron_large_cogwheel"
   },
-  "transitionalItem": {
-    "item": "createdeco:cast_iron_sheet"
+  "second_input": {
+    "tag": "forge:double_sheets/cast_iron"
   },
-  "sequence": [
-    {
-      "type": "create:deploying",
-      "ingredients": [
-        {
-          "item": "createdeco:cast_iron_sheet"
-        },
-        {
-          "tag": "forge:plates/cast_iron"
-        }
-      ],
-      "results": [
-        {
-          "item": "createdeco:cast_iron_sheet"
-        }
-      ]
-    },
-    {
-      "type": "create:deploying",
-      "ingredients": [
-        {
-          "item": "createdeco:cast_iron_sheet"
-        },
-        {
-          "tag": "forge:plates/cast_iron"
-        }
-      ],
-      "results": [
-        {
-          "item": "createdeco:cast_iron_sheet"
-        }
-      ]
-    },
-    {
-      "type": "create:deploying",
-      "ingredients": [
-        {
-          "item": "createdeco:cast_iron_sheet"
-        },
-        {
-          "tag": "forge:plates/cast_iron"
-        }
-      ],
-      "results": [
-        {
-          "item": "createdeco:cast_iron_sheet"
-        }
-      ]
-    },
-    {
-      "type": "create:deploying",
-      "ingredients": [
-        {
-          "item": "createdeco:cast_iron_sheet"
-        },
-        {
-          "tag": "forge:plates/cast_iron"
-        }
-      ],
-      "results": [
-        {
-          "item": "createdeco:cast_iron_sheet"
-        }
-      ]
-    }
-  ],
-  "results": [
-    {
-      "item": "steampowered:cast_iron_flywheel"
-    }
-  ],
-  "loops": 1
+  "tier": 1,
+  "result": {
+    "item": "steampowered:cast_iron_flywheel"
+  }
 }

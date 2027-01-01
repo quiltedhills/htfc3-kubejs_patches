@@ -4,7 +4,8 @@
     "item": "tfc:metal/sheet/steel"
   },
   "result": {
-    "item": "steampowered:steel_cogwheel"
+    "item": "steampowered:steel_cogwheel",
+    "count": 4
   },
   "tier": 4,
   "rules": [

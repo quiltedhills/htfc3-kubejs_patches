@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "MEP",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:sheets/steel"
+    },
+    "E": {
+      "item": "steampowered:cast_iron_steam_engine"
+    },
+    "P": {
+      "item": "create:mechanical_piston"
+    },
+    "M": {
+      "item": "create:precision_mechanism"
+    }
+  },
+  "result": {
+    "item": "steampowered:steel_steam_engine"
+  }
+}

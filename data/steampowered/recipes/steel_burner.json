@@ -1,18 +1,19 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "SBS",
-    "CCC"
+    " S ",
+    "STS",
+    "BBB"
   ],
   "key": {
     "S": {
-      "tag": "forge:double_sheets/steel"
+      "tag": "forge:sheets/steel"
+    },
+    "T": {
+      "item": "steampowered:cast_iron_burner"
     },
     "B": {
-      "item": "immersiveengineering:metal_barrel"
-    },
-    "C": {
-      "item": "tfc:fire_bricks"
+      "item": "tconstruct:seared_bricks"
     }
   },
   "result": {
