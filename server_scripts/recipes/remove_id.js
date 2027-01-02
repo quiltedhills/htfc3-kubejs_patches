@@ -1,6 +1,8 @@
 // priority: 10
 onEvent('recipes', event => {
     event.remove([
+        {id: /tfc_food_compat:bulk_smoking\/breads\/.+/},
+
         {id: 'tfc_ie_addon:crusher/sulfur'},
         {id: 'mekanism:processing/fluorite/from_block'},
         // remove original water flask repair recipes (see `server_scripts/recipes/item_repairing.js`)
